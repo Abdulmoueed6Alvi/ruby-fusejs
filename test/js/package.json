@@ -1,0 +1,9 @@
+{
+  "name": "ruby-fusejs-compat",
+  "private": true,
+  "description": "Runs the same searches in Fuse.js so the Ruby tests can compare results.",
+  "type": "module",
+  "dependencies": {
+    "fuse.js": "7.5.0"
+  }
+}
